@@ -5,8 +5,8 @@
 ```gradle
 repositories {
     maven {
-        name = "ViciousCore"
-        url = uri("https://maven.pkg.github.com/Vicious-MCModding/ViciousCore")
+        name = "ViciousCoreClient"
+        url = uri("https://maven.pkg.github.com/Vicious-MCModding/ViciousCoreClient")
         credentials {
             username = project.findProperty("gpr.user") ?: System.getenv("GPR_USER")
             password = project.findProperty("gpr.key") ?: System.getenv("GPR_API_KEY")
