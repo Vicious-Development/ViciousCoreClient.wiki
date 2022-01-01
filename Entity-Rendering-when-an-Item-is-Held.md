@@ -62,8 +62,8 @@ public class ExampleModItems {
 4. Start the game, when the items are registered you should see a few new things in the resources/vicious/itemrenderoverrides/YOURITEMRESOURCELOCATION
 You'll see directories for each of the model classes you registered. Within these are .json files for every model renderer of that entity, simply change whatever values you need to. (For reference, the letter each value starts with indicates what it is used for. IE tx means translation x). Rotation values are in degrees because what kind of person uses radians amirite?
 5. you'll probably notice that the way your item renders hasn't changed. How unfortunate. You can fix this in a few ways.
-   Option A: Use the Vicious renderer
-   1. Have your renderer extend RenderModeledItem:
+Option A: Use the Vicious renderer
+Have your renderer extend RenderModeledItem:
 ```java
 public class RenderEnergoRifle extends RenderModeledItem {
     public static CCModel defaultmodel = MyLoader.loadModel("x/y/z/location.obj").backfacedCopy();// Counter intuitive, the backfaced copy is what you want.
