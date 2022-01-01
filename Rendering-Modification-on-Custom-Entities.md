@@ -14,7 +14,7 @@ How to override rendering of modded entities:
 
 The next step is to call in your clientInit:
 1. RenderOverrideManager.registerOverrideModel(originalModel,originalRenderer,overriddenModelFunction), it should look something like this: 
-```
+```java
 clientinit(){
    registerOverrideModel(ModelSpider.class, RenderSpider.class, (m)->new OverrideModelSpider((ModelSpider) m))
 }
