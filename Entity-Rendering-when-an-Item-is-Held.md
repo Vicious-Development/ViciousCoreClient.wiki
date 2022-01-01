@@ -97,4 +97,4 @@ GoodEnding: You know how to access variables and get an epic victory royale!
 
 BadEnding: You don't know how to access variables and are very sad and alone in this endeavor :(
 
-**FINAL STEP: ** Call /ircfg reload to reload the override configs when you change a value.
+**FINAL STEP:** Call /ircfg reload to reload the override configs when you change a value.
