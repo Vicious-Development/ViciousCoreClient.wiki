@@ -79,7 +79,7 @@ public class RenderExampleItem extends RenderModeledItem {
         return MyResourceCache.EXAMPLEITEMLOCATION;
     }
 }
-//In that registerRenderers method call:
+//In that registerRenderers method from step 2 call:
 ModelRegistryHelper.registerItemRenderer(this, new RenderExampleItem());
 ```
 GoodEnding: Profit. RenderModeledItem will automatically render the item with the override you've provided.
