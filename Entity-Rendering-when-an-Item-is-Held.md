@@ -64,9 +64,9 @@ You'll see directories for each of the model classes you registered. Within thes
 5. you'll probably notice that the way your item renders hasn't changed. How unfortunate. You can fix this in a few ways.
    Option A: Use the Vicious renderer
    1. Have your renderer extend RenderModeledItem:
-   ```
+   ```java
 public class RenderEnergoRifle extends RenderModeledItem {
-    public static CCModel defaultmodel = MyLoader.loadModel("x/y/z/location.obj").backfacedCopy();// <- Counter intuitive, the backfaced copy is what you want.
+    public static CCModel defaultmodel = MyLoader.loadModel("x/y/z/location.obj").backfacedCopy();// Counter intuitive, the backfaced copy is what you want.
     //A necessity.
     @Override
     public CCModel getModel() {
