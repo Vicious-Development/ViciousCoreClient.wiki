@@ -97,3 +97,6 @@ GoodEnding: You know how to access variables and get an epic victory royale!
 BadEnding: You don't know how to access variables and are very sad and alone in this endeavor :(
 
 **FINAL STEP:** Call /ircfg reload to reload the override configs when you change a value.
+
+
+LOOKING TO USE THIS WITH MODDED ENTITIES? GO [HERE](https://github.com/Vicious-MCModding/ViciousCoreClient/wiki/Rendering-Modification-on-Custom-Entities)
