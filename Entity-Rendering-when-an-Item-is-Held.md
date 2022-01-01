@@ -65,7 +65,7 @@ You'll see directories for each of the model classes you registered. Within thes
 Option A: Use the Vicious renderer
 Have your renderer extend RenderModeledItem:
 ```java
-public class RenderEnergoRifle extends RenderModeledItem {
+public class RenderExampleItem extends RenderModeledItem {
     public static CCModel defaultmodel = MyLoader.loadModel("x/y/z/location.obj").backfacedCopy();// Counter intuitive, the backfaced copy is what you want.
     //A necessity.
     @Override
@@ -77,6 +77,8 @@ public class RenderEnergoRifle extends RenderModeledItem {
         return MyResourceCache.EXAMPLEITEMLOCATION;
     }
 }
+//In that registerRenderers method call:
+ModelRegistryHelper.registerItemRenderer(this, new RenderExampleItem());
 ```
 GoodEnding: Profit. RenderModeledItem will automatically render the item with the override you've provided.
 
