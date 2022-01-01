@@ -18,6 +18,7 @@ public class ItemExample extends ItemGun implements IRenderOverride {
 }
 ```
 This is just an example. All that is required is that your item implements IRenderOverride. One important thing to understand here is that this item is implementing client-sided methods even though this item is likely also present on the server side. There is nothing wrong with this but it is important to understand.
+
 2. **Fully implement IRenderOverride#registerRenderers**
 ```java
 @Override
