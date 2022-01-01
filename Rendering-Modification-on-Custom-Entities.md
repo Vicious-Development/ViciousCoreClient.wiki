@@ -13,14 +13,18 @@ How to override rendering of modded entities:
 5. Add a resetTransformations(boxlist) call to the end of the method if necessary. (Sometimes models don't have their rotations reset on the next render)
 
 The next step is to call in your clientInit:
-1. RenderOverrideManager.registerOverrideModel(originalModel,originalRenderer,overriddenModelFunction), it should look something like this: registerOverrideModel(ModelSpider.class, RenderSpider.class, (m)->new OverrideModelSpider((ModelSpider) m))
-
+1. RenderOverrideManager.registerOverrideModel(originalModel,originalRenderer,overriddenModelFunction), it should look something like this: 
+```
+clientinit(){
+   registerOverrideModel(ModelSpider.class, RenderSpider.class, (m)->new OverrideModelSpider((ModelSpider) m))
+}
+```
 That's all you need to do to add support for overriding an unsupported model. You should be able to add OverrideConfigurations for that model now!
 
 **IMPORTANT SPECIAL CASES!!!**
 There are a few special cases where this may need some help to work.
 1. **If the Model class has ModelRenderer arrays**, the lengths of those arrays must be provided to the OverrideConfigurator
-   To do this, call OverrideConfigurations.putArrayLengths(modelClass, lengths) in your client preInit. The lengths should be inorder of how the arrays appear in the class (line 0 goes before line 1).
+   To do this, call ```OverrideConfigurations.putArrayLengths(modelClass, lengths)``` in your client preInit. The lengths should be inorder of how the arrays appear in the class (line 0 goes before line 1).
    If you fail to do this, the OverrideConfigurations for that model will not be generated properly as they will be assumed to be non-array fields. 
    See ModelSilverfish to see an example of a case of this situation.
    Unfortunately, if the model uses lists of ModelRenderers, VCore does not support modifying lists of renders (yet).
