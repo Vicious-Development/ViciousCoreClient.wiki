@@ -33,6 +33,7 @@ renderconfig is a reference to a HeldItemOverrideCFG object. Obviously we create
 That method essentially registers a Override config for our item which will have a file created in the resources/vicious/itemrenderoverrides/YOURITEMRESOURCELOCATION/YOURITEMRESOURCELOCATION.json
 Next we call HeldItemOverrideCFG#addEntityModelOverrider
 for any of the entities we want the override to apply to. In this case, we want the player and anything that is a instance of ModelBiped. (zombies,skeletons,pigmen,etc...) You may want this to work on spiders as well though, to do so you'd call the same method with ModelSpider.class as a parameter.
+
 3. **When your item is registered, registerRenderers MUST be called. Doing something similar to this will work.**
 ```java
 @Mod.EventBusSubscriber(modid = ExampleMod.MODID)
