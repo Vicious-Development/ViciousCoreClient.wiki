@@ -1,10 +1,10 @@
 If you tried to modify the rendering of non-vanilla entities while they were holding an item and had issues, I'm not surprised. You'll need to take one more step for this to be possible unfortunately.
-There are some prerequisites to using this system though.
+## There are some prerequisites to using this system though.
 1. The entity renderer must have a model in its mainModel field. If you or the creator didn't use this, overriding the model won't be possible.
 2. Should this field exist, all parts of the model must have ModelRenderer fields (I.E. in ModelBiped, there is a bipedLeftArm field). If these fields do not exist, the OverrideConfiguration system won't work as .json files for each part won't be generated.
 3. If all of this exists though, you should be good to get started.
 
-How to override rendering of modded entities:
+## How to override rendering of modded entities:
 
 1. The easiest way to do this is to first copy the OverrideModelSpider class. At the very least try to understand it. 
 2. Rename the class to something like OverrideModel<originalmodelname>. Extend the original model class
