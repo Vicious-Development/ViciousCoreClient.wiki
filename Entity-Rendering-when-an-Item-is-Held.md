@@ -64,7 +64,7 @@ You'll see directories for each of the model classes you registered. Within thes
 5. you'll probably notice that the way your item renders hasn't changed. How unfortunate. You can fix this in a few ways.
    Option A: Use the Vicious renderer
    1. Have your renderer extend RenderModeledItem:
-   ```java
+```java
 public class RenderEnergoRifle extends RenderModeledItem {
     public static CCModel defaultmodel = MyLoader.loadModel("x/y/z/location.obj").backfacedCopy();// Counter intuitive, the backfaced copy is what you want.
     //A necessity.
@@ -77,7 +77,7 @@ public class RenderEnergoRifle extends RenderModeledItem {
         return MyResourceCache.EXAMPLEITEMLOCATION;
     }
 }
-   ```
+```
    2.GoodEnding. Profit. RenderModeledItem will automatically render the item with the override you've provided.
    2.BadEnding. Don't Profit. Either you don't have the override generated OR something else broke OR your item doesn't have a model... Which in this 
    case I don't know why you'd be following this tutorial.
