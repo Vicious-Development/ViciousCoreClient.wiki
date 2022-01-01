@@ -78,7 +78,6 @@ public class RenderEnergoRifle extends RenderModeledItem {
     }
 }
 ```
-   2.GoodEnding. Profit. RenderModeledItem will automatically render the item with the override you've provided.
-2.BadEnding. Don't Profit. Either you don't have the override generated OR something else broke OR your item doesn't have a model... Which in this 
-   case I don't know why you'd be following this tutorial.
+GoodEnding: Profit. RenderModeledItem will automatically render the item with the override you've provided.
+BadEnding: Time to waste another 10 hours of my life. Either you don't have the override generated OR something else broke OR your item doesn't have a model... Which in this case I don't know why you'd be following this tutorial.
    Option B: 
